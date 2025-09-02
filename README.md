@@ -2,11 +2,7 @@
 ![banner](Assets/banner.png)
 # Algorithm Visualizer
 
-A better visualization of different algorithms made with React. 
 
-Visit : https://tamimehsan.github.io/AlgorithmVisualizer/
-
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=TamimEhsan.AlgorithmVisualizer)
 
 Explore more than 24 algorithms with step by step visualization simplifying the learning process and making it more engaging for a better understanding. 
 
